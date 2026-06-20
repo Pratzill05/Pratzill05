@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Pratham Hasotkar 👋
+I am a BscIT graduate looking for entry-level opportunities. 
 
-<!--
-**Pratzill05/Pratzill05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Technical Skills
 
-Here are some ideas to get you started:
+*   **Core Languages (Comfortable):** C, C++, C#
+*   **Familiar With (Academic Knowledge):** Java, Python
+*   **Developer Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Current Focus
+- 🎮 Building 2D/3D interactive mechanics using C# to master Object-Oriented Programming.
+- 📐 Implementing clean architecture patterns (like State Machines and Singletons).
+- 
+
+### 🚀 Featured Work & Learning
+- **CyberGuardians: A CyberSecurity Awareness Game **: My primary academic project. [Click here to view code](LINK_TO_YOUR_FINAL_YEAR_REPO)
+- **[My C# Learning Sandbox]**: My active daily repository where I practice C# fundamentals and syntax. [Click here to view code](LINK_TO_YOUR_SANDBOX_REPO)
+
+### 📧 Contact Me
+- **Email:** hpratham18@gmail.com
+- **LinkedIn:** [Link to your LinkedIn]
