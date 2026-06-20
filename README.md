@@ -13,7 +13,7 @@ I am a BscIT graduate looking for entry-level opportunities.
 - 
 
 ### 🚀 Featured Work & Learning
-- **CyberGuardians: A CyberSecurity Awareness Game **: My primary academic project. [Click here to view code](LINK_TO_YOUR_FINAL_YEAR_REPO)
+- **CyberGuardians: A CyberSecurity Awareness Game **: My primary academic project. [Click here to view code](https://github.com/Pratzill05/Final-Year-Project/blob/main/README.md)
 - **[My C# Learning Sandbox]**: My active daily repository where I practice C# fundamentals and syntax. [Click here to view code](LINK_TO_YOUR_SANDBOX_REPO)
 
 ### 📧 Contact Me
